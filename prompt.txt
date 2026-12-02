@@ -1,3 +1,33 @@
-Analyse the attached reference image and CSV file carefully to identify the exact grid spacing and apply the same spacing to the Xpedition symbol output during conversion. Use the reference files to determine the correct grid dimensions and alignment.
+I want to develop a centralized **Admin Dashboard** for my existing portal.
 
-Important: Modify only the Xpedition symbol output grid spacing. Do not change, modify, remove or affect any other existing features, conversion logic, UI elements or functionalities. Preserve all existing behaviour and verify the changes after implementation.
+**Phase 1 – Complete Portal Analysis**
+- Analyse the entire portal structure, including all available request options, forms, workflows, dropdowns, configurations, email triggers, and database structure.
+- Identify where request names, categories, and options are currently defined.
+- Understand the dependencies between frontend, backend, database, and email functionality.
+
+**Phase 2 – Admin Dashboard Implementation Plan**
+
+Prepare a detailed implementation plan for an Admin Dashboard that allows authorized administrators to:
+
+- Add, edit, enable, disable, and delete request names and options.
+- Manage request categories and dropdown values.
+- Control available requests dynamically without modifying source code.
+- Manage all request-related configurations from one dashboard.
+- Maintain existing portal functionality and UI.
+
+**Critical Email Restriction:**
+- The Admin Dashboard must have an independent email control mechanism.
+- Any request created, edited, enabled, disabled, or deleted through the Admin Dashboard must NEVER trigger an email.
+- Admin configuration changes must not trigger existing email notifications, even when email notifications are enabled for other requests.
+- Preserve existing email functionality for normal user requests.
+- Ensure strict separation between administrative actions and user-request email workflows.
+
+**Important Instructions:**
+1. Do not modify any existing files or source code during this analysis.
+2. Do not execute database INSERT, UPDATE, or DELETE operations.
+3. Do not submit any portal requests or trigger emails or notifications.
+4. Do not change existing configurations or settings.
+5. First provide the complete structural analysis, proposed architecture, database changes, security considerations, and step-by-step implementation plan.
+6. Identify potential risks and explain how existing functionality will be preserved.
+
+**STOP after presenting the implementation plan. Wait for my explicit approval before making any changes.**

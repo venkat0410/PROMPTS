@@ -1,33 +1,19 @@
-I want to develop a centralized **Admin Dashboard** for my existing portal.
+Dear Team,
 
-**Phase 1 – Complete Portal Analysis**
-- Analyse the entire portal structure, including all available request options, forms, workflows, dropdowns, configurations, email triggers, and database structure.
-- Identify where request names, categories, and options are currently defined.
-- Understand the dependencies between frontend, backend, database, and email functionality.
+Once components are created and moved to the Central Library, a detailed checklist must be prepared to verify all dimensions and specifications against the latest component datasheet.
 
-**Phase 2 – Admin Dashboard Implementation Plan**
+The checklist should cover all relevant aspects of the component, ensuring that the created library component matches the latest datasheet. If any discrepancies or required changes are identified, the information must be communicated to the Library Team through the appropriate team leaders for necessary action.
 
-Prepare a detailed implementation plan for an Admin Dashboard that allows authorized administrators to:
+Recently, the verification checklist was shared with the Project Team for comparing the existing library components against the latest datasheets. This activity requires proper attention and follow-up.
 
-- Add, edit, enable, disable, and delete request names and options.
-- Manage request categories and dropdown values.
-- Control available requests dynamically without modifying source code.
-- Manage all request-related configurations from one dashboard.
-- Maintain existing portal functionality and UI.
+Team Leaders are requested to:
 
-**Critical Email Restriction:**
-- The Admin Dashboard must have an independent email control mechanism.
-- Any request created, edited, enabled, disabled, or deleted through the Admin Dashboard must NEVER trigger an email.
-- Admin configuration changes must not trigger existing email notifications, even when email notifications are enabled for other requests.
-- Preserve existing email functionality for normal user requests.
-- Ensure strict separation between administrative actions and user-request email workflows.
+- Ensure that the checklist is reviewed thoroughly.
+- Verify the library components against the latest datasheets.
+- Communicate any discrepancies or required modifications to the Library Team.
+- Ensure that the component requester is informed through email whenever any changes or corrections are identified.
 
-**Important Instructions:**
-1. Do not modify any existing files or source code during this analysis.
-2. Do not execute database INSERT, UPDATE, or DELETE operations.
-3. Do not submit any portal requests or trigger emails or notifications.
-4. Do not change existing configurations or settings.
-5. First provide the complete structural analysis, proposed architecture, database changes, security considerations, and step-by-step implementation plan.
-6. Identify potential risks and explain how existing functionality will be preserved.
+Please ensure this process is followed consistently for all components to maintain accuracy and reliability in the Central Library.
 
-**STOP after presenting the implementation plan. Wait for my explicit approval before making any changes.**
+Regards,
+Venkatesh
